@@ -1,8 +1,9 @@
 name: discussion-writing
-version: 1.0.0
-description: 讨论章节写作框架：核心发现重申、与文献对话（支持/冲突）、理论贡献、实践启示、局限与未来研究
+version: 1.1.0
+description: Discussion chapter framework for empirical papers - restatement, dialogue with the literature (support and conflict), theoretical and practical implications, limitations and future research
 author: Dellop71
 tags:
   - academic-writing
   - manuscript
+  - discussion
 tools: []

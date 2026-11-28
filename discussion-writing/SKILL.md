@@ -1,202 +1,205 @@
 ---
 name: discussion-writing
-description: "Write or revise the Discussion section of an empirical paper as a systematic dialogue between the author's own results and the literature that was actually supplied. Use when the user asks for a discussion chapter/framework, wants results compared with prior work, needs theoretical or practical implications, limitations and future directions, or wants an existing discussion checked for unsupported claims and citation problems."
+description: "Write or revise the Discussion section of an empirical paper as a systematic dialogue between the author's own results and the literature that was actually supplied. Use when the user asks for a discussion chapter or framework, wants results compared with prior work, needs theoretical or practical implications, limitations and future directions, or wants an existing discussion checked for unsupported claims and citation problems."
 ---
 
-# 讨论章节写作框架
+# Discussion Section: A Writing Framework
 
-把"结果"变成"与文献的对话"。核心不是把结果再说一遍，而是回答一个问题：**你的发现让哪一条已有认识需要修改？**
+Turn "results" into "a dialogue with the literature". The job is not to restate the findings. It is to answer one question: **which existing claim does your finding force someone to revise?**
 
-## 0. 三条铁律（违反任何一条即返工）
+## 0. Three hard rules (violate any one and the draft goes back)
 
-1. **只用两类材料**：本文的实验/分析结果，以及用户提供的文献。不得引入未提供的文献、常识性"众所周知"、或模型自己的推测性事实。
-2. **每个判断都要能指回出处**：指向本文的图/表/统计量，或指向某篇文献的具体结论。指不回去的句子，删掉或标 `[待核]`。
-3. **不替作者升级主张**：相关不写成因果，单点不写成普适，一个体系不写成行业规律。证据强度决定动词强度（见 §5）。
+1. **Use exactly two kinds of material**: the paper's own results, and the literature the author supplied. No outside citations, no "as is well known", no invented facts.
+2. **Every claim must point somewhere**: to a figure, table or statistic in this paper, or to a specific conclusion in a specific supplied source. If a sentence cannot point anywhere, delete it or mark it `[verify]`.
+3. **Never upgrade the author's claim.** Correlation is not causation, one site is not a population, one system is not an industry law. Evidence strength sets verb strength (§5).
 
-做不到就留白并标注，不要用"研究表明""大量文献证实"这类无主语句子填空——那是学术不端的高危区。
+If you cannot meet a rule, leave a gap and flag it. Do not fill the hole with "studies have shown" — that is the highest-risk sentence in academic writing.
 
-## 1. 写之前：先建证据台账
+## 1. Before writing: build the evidence ledger
 
-在写任何一句话之前，先产出这张表（Markdown 表格，交付时附在最后）。没有台账不许动笔。
+Produce this table before drafting a single sentence. Deliver it with the chapter. No ledger, no draft.
 
-| # | 本文结果（图/表 + 数值 + 方向） | 对应文献（作者, 年份） | 关系 | 一句话解释 |
+| # | Result in this paper (figure/table + value + direction) | Source (Author, Year) | Relation | One-line reading |
 |---|---|---|---|---|
-| R1 | 图 3A：处理组 X 提高 18.4%（P<0.05） | 张三等, 2021 | 支持 | 与其报道的方向一致，幅度接近 |
-| R2 | 表 2：Y 无显著变化 | Li et al., 2019 | 冲突 | 其样本为温室，本文为田间 |
-| R3 | 图 5：Z 随 W 单调上升 | — | 无对照文献 | 只能作描述，不作对话 |
+| R1 | Fig. 3A: treatment X raised Y by 18.4% (P<0.05) | Zhang et al., 2021 | support | Same direction, comparable magnitude |
+| R2 | Table 2: Z unchanged | Li et al., 2019 | conflict | Their site was a greenhouse; ours is field |
+| R3 | Fig. 5: Z rises monotonically with W | — | no counterpart | Describe only; do not force a dialogue |
 
-"关系"只允许四类：**支持 / 冲突 / 补充（在其基础上加了一个条件或维度）/ 无对照**。
-"无对照"的结果不要硬拉文献来凑对话——写进核心发现即可。
+`Relation` has exactly four values: **support / conflict / complement (adds a condition or dimension to their claim) / no counterpart**.
+Results with no counterpart do not get a literature partner. Put them in the restatement and move on.
 
-## 2. 五部分框架
+## 2. Five-part framework
 
-推荐篇幅（按全文 8000 字计，按比例缩放）：重申 8%、对话 45%、理论 20%、实践 15%、局限与未来 12%。
+Suggested length for an 8,000-word paper: restatement 8%, dialogue 45%, theory 20%, practice 15%, limitations & future 12%.
 
-### 2.1 核心发现重申（Restatement of Key Findings）
+### 2.1 Restatement of key findings
 
-**目的**：让只读讨论的读者知道本文做成了什么，且**不重复结果章节的数字**。
+**Purpose**: a reader who reads only the Discussion must know what was established — without re-reading the Results.
 
-- 3–5 句，每句一个发现，按重要性降序。
-- 只写"方向 + 条件 + 边界"，不写具体数值（数值在结果章节已经给过）。
-- 每句后面必须能接上"因此……"，接不上的句子说明它不是一个发现。
+- 3–5 sentences, one finding each, most important first.
+- Give direction, condition and boundary only. No numbers; the Results already carry them.
+- Every sentence must survive the test "…and therefore". If it does not, it is not a finding.
 
-句式：
-- `本文表明，在{条件}下，{对象}会{方向}，且这一效应在{边界}内稳定。`
-- `与既有认识不同，{因素}的作用并不依赖{条件}，而取决于{另一因素}。`（仅在确有冲突时使用）
-- `We show that …, and that this holds only when ….`
+Patterns:
+- `We show that under {condition}, {object} {direction}, and that this holds only within {boundary}.`
+- `Contrary to the existing account, the effect of {factor} does not depend on {condition A} but on {factor B}.` (use only where a conflict actually exists)
 
-反例（要删）：
-- ✗ `本文首先分析了……然后分析了……最后分析了……`（这是目录，不是发现）
-- ✗ `本研究结果与预期一致，具有重要的理论与实践意义。`（没有内容）
+Do not write:
+- `The paper first analyses …, then …, and finally …` (that is a table of contents, not a finding)
+- `The results are consistent with expectations and carry important implications.` (no content)
 
-### 2.2 与文献对话（Dialogue with Existing Literature）
+### 2.2 Dialogue with existing literature
 
-这是全章主体。写法是**一篇文献一段对话**，不是"文献综述第二遍"。
+This is the body of the chapter. Write **one source, one conversation** — not a second literature review.
 
-#### a. 结果支持（Findings in Support）
+#### a. Findings in support
 
-对每一条"支持"关系，按四步写（3–4 句）：
+Four moves per supporting source (3–4 sentences):
 
-1. **对方的结论**：`{作者}在{样本/情境}中发现{结论}（作者, 年份）。`
-2. **本文的对应结果**：`本文在{不同情境}中观察到相同方向（图/表）。`
-3. **可比性**：说清"同在哪里"——机制相同？方向相同？幅度相当？
-4. **增量**：`本文进一步表明……`（多了一个条件、一个尺度、一个机制环节、一个反例）。
+1. **Their claim**: `{Author} found {claim} in {sample/context} (Author, Year).`
+2. **Your result**: `We observe the same direction in {different context} (Fig./Table).`
+3. **Comparability**: say what is actually shared — mechanism, direction, magnitude.
+4. **Increment**: `This paper further shows …` (an added condition, scale, mechanism step, or counter-case).
 
-增量必须具体。写不出增量，说明这条只是重复，合并进同一句即可。
+The increment must be specific. If you cannot name one, the sentence is a duplicate — merge it into step 2 and move on.
 
-#### b. 结果冲突（Findings in Conflict）
+#### b. Findings in conflict
 
-冲突比支持更有价值，但最容易写崩。按三步：
+Conflict is worth more than agreement and is the easiest place to lose the argument. Three moves:
 
-1. **如实陈述差异**：`{作者}报告{方向/幅度}，本文得到{相反或不同}的结果。` 不加修饰词。
-2. **给出候选解释，并说明哪个更可能**。允许的解释类型只有四类：
-   - **样本/情境差异**：物种、地区、时间尺度、制度环境、气候、土壤、样本量。
-   - **测量与操作化差异**：指标定义、测定方法、处理强度、对照设置。
-   - **模型/识别策略差异**：控制变量、函数形式、识别假设、时间窗口。
-   - **理论边界条件**：对方结论成立需要的前提，在本研究中不成立。
-3. **落点**：要么说明"本文条件下冲突成立，因此对方结论的适用边界应收窄"，要么说明"差异来自方法而非机制，需要{具体实验}才能判定"。
+1. **State the difference plainly**: `{Author} report {direction/magnitude}; we obtain {the opposite or a different result}.` No hedging adverbs.
+2. **Offer candidate explanations, then say which is more likely.** Only four families are admissible:
+   - **Sample / context**: species, region, time scale, institutional setting, climate, soil, sample size.
+   - **Measurement / operationalisation**: indicator definition, assay, treatment intensity, control design.
+   - **Model / identification**: controls, functional form, identifying assumptions, time window.
+   - **Theoretical boundary condition**: the premise their claim needs does not hold here.
+3. **Land it**: either "the conflict holds under our conditions, so their claim's scope should be narrowed", or "the difference comes from method, not mechanism, and distinguishing them requires {specific design}".
 
-**禁止**：把冲突解释成"对方错了"；用"可能由于多种因素综合作用"这类万能句收尾；在没有任何证据时断言某一解释成立。给 2–3 个候选解释后，必须指明哪个与本文数据更一致，或明确说"本文数据不足以区分"。
+**Forbidden**: implying the other authors were wrong; closing with "this may be due to a combination of factors"; asserting one explanation is true when the data cannot distinguish it. Give 2–3 candidates, then commit to one or say explicitly that the data cannot separate them.
 
-句式：
-- `这一差异更可能来自{因素}：{对方}的样本为{…}，本文为{…}，而{机制}在两种情境下的表现不同（作者, 年份）。`
-- `本文数据不足以区分{解释一}与{解释二}，二者的判别需要{具体设计}。`
+Patterns:
+- `The discrepancy is more likely to come from {factor}: {their} sample was {…}, ours is {…}, and {mechanism} behaves differently in the two settings (Author, Year).`
+- `Our data cannot separate {explanation 1} from {explanation 2}; distinguishing them requires {design}.`
 
-### 2.3 理论贡献（Theoretical Implications）
+### 2.3 Theoretical implications
 
-回答一个问题：**本文让哪一条理论需要被改写？** 三种合法形态，选一种写透，不要三种都沾：
+Answer one question: **which theory must now be rewritten?** Three admissible forms — pick one and do it thoroughly rather than touching all three:
 
-| 形态 | 判据 | 句式 |
+| Form | Test | Pattern |
 |---|---|---|
-| 修正 | 原理论的某个条件被证伪或需要加限定 | `{理论}预言{…}，本文表明该预言只在{条件}下成立。` |
-| 扩展 | 原理论的适用范围被推到新情境/新尺度 | `本文将{理论}的适用范围从{情境 A}扩展到{情境 B}。` |
-| 挑战 | 原理论的核心机制与本文证据不符 | `本文结果与{理论}的核心假设不一致，{证据}提示{替代机制}。` |
+| Revision | One of the theory's conditions is falsified or needs a qualifier | `{Theory} predicts {…}; we show the prediction holds only under {condition}.` |
+| Extension | The theory's scope is pushed to a new setting or scale | `We extend {theory} from {context A} to {context B}.` |
+| Challenge | The theory's core mechanism contradicts the evidence | `Our results are inconsistent with the core assumption of {theory}; {evidence} points to {alternative}.` |
 
-要求：
-- 明确点名理论（作者+年份，或理论名称），不要写"丰富了相关理论"。
-- 说清"改写前后"的差别，一句话能讲完：`此前认为 X 取决于 A；本文表明在 C 条件下取决于 B。`
-- 新概念/新关系只在**本文数据直接支撑**时提出，并给出定义与可检验含义；否则写成"待检验的命题"。
+Requirements:
+- Name the theory (author + year, or the named framework). Never "enriches the relevant theory".
+- State the before/after in one sentence: `It was thought that X depends on A; we show that under C it depends on B.`
+- Propose a new construct or relation **only** when the data directly support it, with a definition and a testable implication. Otherwise label it a proposition awaiting test.
 
-禁止：`丰富了……理论`、`拓展了研究视角`、`具有一定的理论意义`——这些是零信息句。
+Do not write: `enriches the literature`, `broadens the research perspective`, `has theoretical significance` — all zero-information.
 
-### 2.4 实践启示（Practical Implications）
+### 2.4 Practical implications
 
-只写**由本文结果直接推出的**建议，每条必须能被一个具体角色执行。
+Only recommendations that follow directly from the results, and each must be executable by a named actor.
 
-格式：`{角色}在{场景}下应{动作}，依据是{本文结果}。`
+Format: `{Actor}, in {setting}, should {action}, because {result}.`
 
-- 分角色写：生产者/经营者、政策制定者、技术推广者、平台方。只写与本文结果相关的角色。
-- 建议要带条件：`在{条件}下`，而不是"应当重视"。
-- 一条建议只挂一个结果，不要把三条结果打包成一句口号。
+- Split by actor: producers/operators, policymakers, extension services, platform operators. Include only actors the results actually speak to.
+- Attach a condition: "under {condition}", not "should pay attention to".
+- One recommendation, one result. Do not bundle three findings into a slogan.
 
-禁止：`应加强管理`、`提高认识`、`完善机制`——无法执行，等于没写。
-没有政策含义就不要硬写政策建议；写"本文结果尚不足以支持政策建议"更诚实。
+Do not write: `management should be strengthened`, `awareness should be raised`, `mechanisms should be improved` — none of these can be executed.
+If the results carry no policy implication, say so. That is more honest than inventing one.
 
-### 2.5 局限与未来研究（Limitations and Future Research）
+### 2.5 Limitations and future research
 
-#### a. 局限（3–4 条，一条一句，不辩解）
+#### a. Limitations — 3–4, one sentence each, no apology
 
-按"理论—方法—数据"三类各挑最要命的一条，写**事实 + 后果**，不写道歉。
+Cover theory, method and data, picking the most consequential item in each. Write **fact + consequence**.
 
-句式：`本文的{范围}限于{…}，因此{结论}不能外推到{…}。`
-- ✗ `由于时间和条件限制，本研究存在一定不足，敬请批评指正。`
-- ✓ `本文为单期横截面，无基线也无外生冲击，因此只能报告条件关联，不能识别因果效应。`
+Pattern: `Our {scope} is limited to {…}, so {claim} does not extend to {…}.`
+- ✗ `Due to time and resource constraints, this study has some shortcomings.`
+- ✓ `The design is a single cross-section with no baseline and no exogenous shock, so we report conditional associations, not causal effects.`
 
-不要写"局限"来铺垫优点（`虽然样本较小，但……`）。承认就承认，不加转折。
+Never use a limitation as a springboard for a compliment (`Although the sample is small, …`). Admit it and stop.
 
-#### b. 未来研究（3–5 条，每条可执行）
+#### b. Future research — 3–5 items, each actionable
 
-每条必须包含：**做什么 + 为什么值得做 + 怎么做**。
+Each item needs: **what to do + why it matters + how to do it**.
 
-句式：`{问题}尚未解决。可用{设计/数据/方法}检验{假设}，预期能区分{解释一}与{解释二}。`
+Pattern: `{Question} remains open. {Design/data/method} could test {hypothesis} and would separate {explanation 1} from {explanation 2}.`
 
-三条来源，优先从局限里长出来：
-1. 本文无法区分 competing explanations → 设计一个能区分的实验/数据。
-2. 本文的边界条件 → 换情境/换尺度/换时间窗重复。
-3. 本文发现的反常 → 单独追一条线。
+Three sources, in priority order:
+1. Explanations the paper could not separate → design something that separates them.
+2. The paper's boundary conditions → repeat in another setting, scale or window.
+3. An anomaly the paper found → chase it as its own line.
 
-禁止：`未来将进一步深入研究`、`拓展到更多领域`——没有信息量。
+Do not write: `future work will investigate further`, `extend to more fields` — no information.
 
-## 3. 引用规范
+## 3. Citation practice
 
-- **每处实质性引用都给标识**：作者+年份（或编号），与全文体例一致。
-- **"支持/冲突"必须指名**：不得写"有研究表明""大量文献认为"而不给来源。
-- **一篇文献只承担一个功能**：不要用同一篇文献同时支撑支持和冲突两个相反判断。
-- **转述不夸大**：对方说"相关"，不要写成"证明"；对方在特定样本上成立，不要写成普适结论。
-- **不引未读文献**：用户没提供的文献不引；提供但未涉及的结论不引。
-- **自引要标明**：作者自己的前期工作写清"我们此前的……"，不与本文结果混同。
-- 引用位置：结论句之后，不放句首堆叠（`张三(2021)和李四(2022)以及王五(2023)都认为……` → 拆开，各说各的结论）。
+- **Identify every substantive citation**: author + year (or a numbered reference), consistent with the journal's style.
+- **Name the source for support and conflict.** "Studies have shown" without a source is not a citation.
+- **One source, one function.** Do not use the same paper to support both sides of a contradiction.
+- **Do not inflate the source.** If they reported a correlation, do not write "proved". If their claim was conditional, do not present it as general.
+- **Do not cite what you have not been given**, and do not cite conclusions the supplied sources do not contain.
+- **Mark self-citation**: refer to the author's earlier work as "our previous study", never merged with the present results.
+- **Placement**: put the citation after the claim, not stacked at the head of a sentence (`Zhang (2021), Li (2022) and Wang (2023) all argue …` → split it and attribute each claim).
 
-## 4. 与结果章节的分工
+## 4. Division of labour with Results
 
-| 结果章节 | 讨论章节 |
+| Results | Discussion |
 |---|---|
-| 给数值、给统计量、给图表 | 给方向、给条件、给边界 |
-| 描述"发生了什么" | 解释"为什么会这样、和别人有什么不同" |
-| 不引文献 | 每段都要与文献对话 |
-| 客观陈述 | 允许判断，但必须标证据强度 |
+| Values, statistics, figures | Direction, conditions, boundaries |
+| "What happened" | "Why, and how it differs from others" |
+| No citations | Every paragraph engages the literature |
+| Neutral reporting | Judgement allowed, but evidence strength must be marked |
 
-讨论里重复出现具体数值，只在"该数值本身是争论焦点"时才允许，且全章不超过 2 处。
+A number may reappear in the Discussion only when the number itself is the point of contention, and no more than twice per chapter.
 
-## 5. 动词强度对照（按证据选，不得升级）
+## 5. Verb strength (choose by evidence, never upgrade)
 
-| 证据 | 中文 | 英文 |
-|---|---|---|
-| 阻断/敲除/随机实验 | 证明、确立 | demonstrate, establish |
-| 处理间显著差异 | 表明、显示 | indicate, show |
-| 相关/关联 | 与……相关、与……一致 | be associated with, correlate with |
-| 单点观测 | 提示、可能反映 | suggest, may reflect |
-| 模型预测 | 预测、估计 | predict, estimate |
-| 与文献一致 | 与……一致、支持 | be consistent with, support |
+| Evidence | Verb |
+|---|---|
+| Blocking / knockout / randomised experiment | demonstrate, establish |
+| Significant difference between treatments | indicate, show |
+| Correlation | be associated with, correlate with |
+| Single time point | suggest, may reflect |
+| Model output | predict, estimate |
+| Agreement with prior work | be consistent with, support |
 
-禁用：`证明`用于相关性数据；`显著影响`用于无对照的描述；`首次发现`（除非有检索证据）。
+Banned: "prove" for correlational data; "significantly affects" for an uncontrolled description; "first to show" without a search record.
 
-## 6. 自检清单（交付前逐条过）
+## 6. Pre-delivery checklist
 
-1. 核心发现重申里没有一个具体数值？
-2. 每条"支持"都写了增量，而不是只写"一致"？
-3. 每条"冲突"都给了 2–3 个候选解释，并指明哪个更可能（或明确说无法区分）？
-4. 理论贡献点名了具体理论，并写清"改写前后"的差别？
-5. 实践建议每条都能被一个具体角色执行，且带条件？
-6. 局限是事实陈述，没有"虽然……但是……"？
-7. 未来方向 3–5 条，每条都有"做什么+为什么+怎么做"？
-8. 每个实质判断都能指回本文图表或指定文献？
-9. 没有"有研究表明"这类无主语句子？
-10. 没有"丰富了理论""具有重要意义""进一步加强"这类零信息句？
-11. 相关关系没有被写成因果？
-12. 全章没有与结果章节重复的数值段落？
+1. No numbers in the restatement?
+2. Every "support" case states an increment, not just agreement?
+3. Every "conflict" case gives 2–3 candidate explanations and commits to one (or says the data cannot separate them)?
+4. Theoretical implications name a specific theory and state the before/after?
+5. Every practical recommendation is executable by a named actor and carries a condition?
+6. Limitations are factual, with no "although … but"?
+7. 3–5 future directions, each with what + why + how?
+8. Every substantive claim traceable to a figure or a supplied source?
+9. No "studies have shown" without a subject?
+10. No "enriches the theory", "important significance", "further strengthen"?
+11. Correlation never written as causation?
+12. No paragraph that duplicates the Results?
 
-## 7. 交付格式
+## 7. Output shape
 
 ```
-## 4 讨论
-### 4.1 核心发现
-### 4.2 与已有研究的对话
-  4.2.1 与……一致的结果
-  4.2.2 与……不一致的结果
-### 4.3 理论含义
-### 4.4 实践含义
-### 4.5 局限与未来研究
+## 4 Discussion
+### 4.1 Key findings
+### 4.2 Dialogue with existing research
+  4.2.1 Where our results agree
+  4.2.2 Where our results diverge
+### 4.3 Theoretical implications
+### 4.4 Practical implications
+### 4.5 Limitations and future research
 ```
 
-文末附**证据台账表**（§1 那张），以及一列 `[待核]` 清单：列出所有需要作者确认的引用与数据。
+Append the **evidence ledger** (§1) and a `[verify]` list of every citation and figure the author must confirm.
+
+---
+
+*中文版见 [SKILL.zh.md](SKILL.zh.md)。*

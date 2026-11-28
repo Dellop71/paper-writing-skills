@@ -1,183 +1,188 @@
 ---
 name: introduction-writing
-description: "Write or revise the Introduction of an empirical paper using the six-paragraph argumentative structure (background, literature review, objectives/content/features, findings, value, organization). Use when the user asks how to write an introduction, needs the introduction diagnosed for missing argumentation, wants the research question sharpened, or needs the literature review reframed as a gap the paper fills."
+description: "Write or revise the Introduction of an empirical paper using the six-paragraph argumentative structure (background, literature review, objectives/content/features, findings, value, organisation). Use when the user asks how to write an introduction, needs an introduction diagnosed for missing argumentation, wants the research question sharpened, or needs the literature review reframed as a gap the paper fills."
 ---
 
-# 引言写作（六段论）
+# Introduction Writing: The Six-Paragraph Argument
 
-依据《实证论文写作八讲》第三讲整理。核心判断只有一句：**引言是议论文，不是介绍。**
-介绍是把研究目标、思路、方法、结论一一列出来；论证是用证据支持一个论点——"这项研究重要、新、可行"。
+Based on Lecture 3 of *Eight Lectures on Empirical Paper Writing*. One sentence carries the whole method: **an introduction is an argument, not an introduction.**
 
-## 0. 引言的定位
+An "introduction" lists the objective, approach, method and conclusion. An argument uses evidence to support a claim — that this study is important, new, and feasible.
 
-| 维度 | 要求 |
+## 0. What an introduction is for
+
+| Dimension | Requirement |
 |---|---|
-| 内容 | 论证本研究的重要性、创新性、理论价值与现实意义 |
-| 形式 | 六部分：研究背景 / 文献述评 / 研究目标内容及特点 / 研究发现 / 研究价值与意义 / 内容安排 |
-| 表达 | 议论文：结合经验事实与已有研究，按一定逻辑用证据支持论点 |
-| 特征 | 独立性（可独立成文）、论证性（不平铺直叙）、创新性（选题立意新） |
+| Content | Argue the importance, novelty, theoretical value and practical significance of this study |
+| Form | Six parts: background / literature review / objectives, content and features / findings / value and significance / organisation |
+| Mode | Argumentative: combine empirical facts with prior research, and support the claim with evidence in a deliberate order |
+| Traits | Self-contained, argumentative, novel |
 
-**三元素**：功能（提出问题/假说 → 检验假说 → 论证假说）、动作（概括、比较、论证）、对象（新旧假说、理论假设与经验证据）。三者必须对齐——功能决定动作，动作指向对象。
+**Three elements**: function (raise the question or hypothesis → test it → argue for it), action (summarise, compare, argue), object (new vs. old hypotheses, theoretical assumptions and empirical evidence). They must line up: function dictates action, action points at object.
 
-**论证的三条路径**（缺一条，引言的论证就不完整）：
-1. 阐明研究自身的逻辑自洽（含经验逻辑）；
-2. 与已有研究比较，说明区别与联系；
-3. 论证研究设计能有效检验假说。
+**Three routes of argumentation** — an introduction that misses one is incomplete:
+1. Show that the study's own logic is internally consistent (including its empirical logic).
+2. Compare with prior work and state the difference and the connection.
+3. Argue that the design can actually test the hypothesis.
 
-## 1. 六段论：每段写什么
+## 1. Six paragraphs: what each one does
 
-篇幅参考（全文 8000 字）：背景 15%、文献述评 35%、目标内容特点 20%、发现 10%、价值 12%、安排 8%。
+Suggested length for an 8,000-word paper: background 15%, literature review 35%, objectives/content/features 20%, findings 10%, value 12%, organisation 8%.
 
-### 第 1 段 研究背景 —— 动作：描述；对象：事实、数据、新闻；功能：铺垫问题
+### Paragraph 1 — Background · action: describe · object: facts, data, news · function: set up the question
 
-依次交代：**现实背景（变化、冲突或矛盾）→ 引向所研究领域的问题**。
+Move from **a real-world change, conflict or contradiction → the question this field studies**.
 
-- 从具体事实切入：一个数据、一条政策、一个反常现象。不要从"随着……的不断发展"起步。
-- 背景只保留"能推出问题"的部分。与问题无关的行业概况、政策罗列，删。
-- 段末必须落到问题上，且这句要与第 2 段的问题直接咬合。
+- Open on a concrete fact: a statistic, a policy, an anomaly. Never "with the continuous development of…".
+- Keep only the background that implies the question. Industry overviews and policy lists that do not bear on it get cut.
+- The paragraph must end on the question, and that closing sentence must interlock with the opening of paragraph 2.
 
-句式：
-- `20XX 年以来，{指标}由{a}增至{b}，但{群体/地区}的{另一指标}同期下降{c}。这一背离提示{问题}。`
-- `{政策}要求{…}，而{现实}仍为{…}，二者之间的差距构成本文的问题起点。`
+Patterns:
+- `Since {year}, {indicator} rose from {a} to {b}, while {another indicator} for {group/region} fell by {c}. This divergence points to {question}.`
+- `{Policy} requires {…}, but in practice {…}; the gap between them is where this paper starts.`
 
-反例：
-- ✗ `随着我国经济的快速发展，某某行业取得了长足进步，受到了广泛关注。`（进入主题太慢）
-- ✗ `某某是国民经济的重要支柱，具有重要的战略意义。`（与问题无关的宏大背景）
+Do not write:
+- `With the rapid development of the economy, the {industry} has made great progress and attracted wide attention.` (too slow to the point)
+- `{Industry} is a pillar of the national economy and of strategic importance.` (background unrelated to the question)
 
-### 第 2 段 文献述评 —— 动作：分类、比较与验证；对象：理论与实践之间的差距；功能：提出问题
+### Paragraph 2 — Literature review · action: classify, compare, verify · object: the gap between theory and practice · function: raise the question
 
-这是全篇最关键的一段，也是"论证"最集中的地方。
+The most important paragraph, and where the argument concentrates.
 
-做法：
-1. **按研究问题分层/分点**，不按时间流水账。可按"研究对象—机制—方法"分层，或按"正方—反方"分点。
-2. 每层写清：这一派做了什么、得出什么、**没做什么**。
-3. 收口必须是**具体差距**：不是"研究较少"，而是"在{条件}下，{机制}尚未被检验"。
-4. 差距要与本文创新点一一对应：下文能做的，正好是这里没做到的。
+Method:
+1. **Stratify by research question**, not chronologically. Stratify by object–mechanism–method, or by position–counter-position.
+2. For each stratum: what this line did, what it concluded, **and what it did not do**.
+3. Close on a **specific gap**: not "few studies exist", but "{mechanism} has not been tested under {condition}".
+4. The gap must map one-to-one onto the paper's contribution: what this paper can do is exactly what the prior work did not.
 
-句式：
-- `已有研究在{A}上取得共识（作者, 年份；作者, 年份），但对{B}仍存在分歧：一方认为{…}，另一方认为{…}。`
-- `上述工作多以{样本/情境}为对象，{条件}下的{机制}尚未被检验。`
-- `{方法}能够识别{…}，但无法区分{…}，这限制了对{问题}的回答。`
+Patterns:
+- `Prior work agrees on {A} (Author, Year; Author, Year) but disagrees on {B}: one line holds {…}, another {…}.`
+- `These studies take {sample/context} as their object; {mechanism} under {condition} remains untested.`
+- `{Method} can identify {…} but cannot separate {…}, which limits any answer to {question}.`
 
-**两个必须注意的区别**：
-- 引言里的文献述评 ≠ 正文的"文献综述"。前者为**凸显本文贡献**服务，篇幅短、指向明确；后者求全。
-- 述评必须有**评价**，评价必须有**针对性**：写出"别人没做到、而下文自己能做到"的那一件事。
+**Two distinctions that are usually missed**:
+- The literature review in the introduction ≠ the "literature review" section of the body. The former exists to **foreground this paper's contribution**: short, targeted. The latter aims at completeness.
+- The review must **evaluate**, and the evaluation must be **specific**: name the one thing others did not do that this paper does.
 
-反例：
-- ✗ `张三(2020)研究了A，李四(2021)研究了B，王五(2022)研究了C。`（罗列，无比较无评价）
-- ✗ `已有研究取得了丰硕成果，但仍有待深入。`（无信息量的差距）
+Do not write:
+- `Zhang (2020) studied A, Li (2021) studied B, Wang (2022) studied C.` (a list, no comparison, no evaluation)
+- `Prior research has produced rich results, but further depth is still needed.` (a gap with no content)
 
-### 第 3 段 研究目标、内容及特点 —— 动作：概括与总结；功能：报告内容
+### Paragraph 3 — Objectives, content and features · action: summarise · function: report
 
-分三层写，且三层都要围绕**创新点**（创新点集中在假说上）：
+Three layers, all anchored to the contribution, which lives in the hypothesis:
 
-1. **目标**：要明确。一句话说清"要回答哪个问题"。
-2. **内容**：要具体。可分条，写清用什么数据、什么设计、检验什么。
-3. **特点**：写出与别人不一样的地方——是样本新、条件新、机制新，还是识别策略新。
+1. **Objective** — precise. One sentence: which question will be answered.
+2. **Content** — concrete. May be itemised: which data, which design, which hypothesis tested.
+3. **Features** — what is different from prior work: new sample, new condition, new mechanism, or new identification strategy.
 
-**不能"横空出世"**：本段第一句要与第 2 段末句的"突破方向"直接衔接。上一段说"尚未检验"，这一段就说"本文检验它"。
+**It cannot appear out of nowhere.** The first sentence must pick up the "direction of breakthrough" that closed paragraph 2. If paragraph 2 said "untested", this paragraph says "we test it".
 
-句式：
-- `针对上述差距，本文以{对象}为样本，检验{假说}：在{条件}下，{A}通过{机制}影响{B}。`
-- `与已有研究相比，本文的特点在于{三点，各一句}。`
+Patterns:
+- `To address this gap, we take {object} as our sample and test {hypothesis}: under {condition}, {A} affects {B} through {mechanism}.`
+- `Relative to prior work, three features stand out: {…}; {…}; {…}.`
 
-反例：
-- ✗ `本文的研究目标是对某某问题进行深入探讨。`（目标不明确）
-- ✗ `本文的创新点在于首次研究了某某问题。`（"首次"需检索证据，否则删）
+Do not write:
+- `The objective of this paper is to conduct an in-depth exploration of {topic}.` (not an objective)
+- `This is the first study to examine {topic}.` (delete unless you have a search record)
 
-### 第 4 段 研究发现 —— 动作：总结；功能：结论总结
+### Paragraph 4 — Findings · action: summarise · function: conclude
 
-针对第 3 段的问题与目标，给出**正面回答**，特别是**假说检验的结果**。
+Answer the question posed in paragraph 3 directly, especially the **result of the hypothesis test**.
 
-- 分点写，最重要的放最前。
-- 只写方向与条件，不写具体数值（数值在结果章节）。
-- 每条发现都要能对上第 3 段的一个目标——对不上说明要么目标多了，要么发现少了。
+- Itemise, most important first.
+- Direction and condition only, no values (values belong to Results).
+- Every finding must map to an objective in paragraph 3. If it does not, either the objective is surplus or the finding is missing.
 
-句式：
-- `研究发现，{结论一}；这一效应在{条件}下增强，在{另一条件}下消失。`
-- `与预期一致/不一致的是，{…}。`
+Patterns:
+- `We find that {finding 1}; the effect strengthens under {condition} and disappears under {another}.`
+- `Consistent with / contrary to expectation, {…}.`
 
-### 第 5 段 研究价值与意义 —— 动作：提炼与挖掘；对象：问题、理论和现实场景；功能：论证价值
+### Paragraph 5 — Value and significance · action: distil · object: the question, theory and real-world settings · function: argue for value
 
-在发现的基础上论证价值，**针对可能的创新**，不要泛泛而谈。
+Argue value on top of the findings, **targeted at the contribution**. Never generic.
 
-- 理论价值：本文让哪条已有认识需要修正/扩展（写法同讨论章的理论贡献，但只写一句，不展开）。
-- 现实意义：对哪个具体角色、在什么场景下有用。
-- 价值与创新同等重要：只说"新"不说"有用"，审稿人会问"那又怎样"。
+- Theoretical value: which existing claim now needs revision or extension — one sentence, not a paragraph (the full argument belongs to the Discussion).
+- Practical significance: for which actor, in which setting.
+- Value and novelty carry equal weight. If you claim novelty but not usefulness, the reviewer asks "so what".
 
-句式：
-- `本文的价值在于，{理论}关于{…}的判断需要加上{条件}这一限定。`
-- `对{角色}而言，本文结果意味着在{场景}下应{动作}。`
+Patterns:
+- `The value of this paper is that the claim in {theory} about {…} needs the qualifier {condition}.`
+- `For {actor}, our results imply {action} under {setting}.`
 
-反例：
-- ✗ `本研究具有重要的理论意义和实践价值。`（零信息）
-- ✗ `为相关部门制定政策提供了参考。`（哪个部门、什么政策、怎么参考）
+Do not write:
+- `This study has important theoretical and practical value.` (zero information)
+- `It provides a reference for relevant departments to formulate policy.` (which department, which policy, referenced how?)
 
-### 第 6 段 内容安排 —— 动作：描述；功能：展示结构
+### Paragraph 6 — Organisation · action: describe · function: show the structure
 
-不是把目录罗列一遍，而要写出**设计与计划的味道**：让读者看到这是你的部署，不是路牌。
+Not a table of contents. It should read as **a plan**: the deployment of the design and the analysis strategy, not signposts.
 
-- 写清"每一节承担哪个论证任务"，而不是"第二节写了什么"。
-- 3–4 句足够。
+- Say which argumentative task each section carries, not merely what each section contains.
+- Three to four sentences.
 
-句式：
-- `本文余下部分安排如下：第 2 节交代数据与识别策略，第 3 节报告{…}，第 4 节讨论{…}，第 5 节总结。`
-- 更好的写法：`为回答上述问题，本文先{…}，再{…}，最后{…}。`
+Pattern:
+- `The remainder proceeds as follows: Section 2 sets out data and identification, Section 3 reports {…}, Section 4 discusses {…}, Section 5 concludes.`
+- Better: `To answer the question, we first {…}, then {…}, and finally {…}.`
 
-反例：
-- ✗ `第二部分是文献综述，第三部分是研究设计，第四部分是实证结果，第五部分是结论。`（指路牌）
+Do not write:
+- `Section 2 is the literature review, Section 3 the research design, Section 4 the empirical results, Section 5 the conclusion.` (pure signposting)
 
-## 2. 结构与衔接
+## 2. Structure and seams
 
-**行文顺序**：问题 → 已有研究 → 本研究。三者是递进关系，不是并列关系。
+**Order**: question → prior research → this study. These are cumulative, not parallel.
 
-**两处必须呼应的接缝**（最容易被审稿人抓）：
-1. 第 1 段末句（切题的问题）↔ 第 2 段首句（针对该问题的研究现状）。
-2. 第 2 段末句（未来可能的突破方向）↔ 第 3 段首句（本文正是做这个突破）。
+**Two seams that must interlock** (the first thing a reviewer checks):
+1. Last sentence of paragraph 1 (the question, made specific) ↔ first sentence of paragraph 2 (the state of research on exactly that question).
+2. Last sentence of paragraph 2 (the direction of a possible breakthrough) ↔ first sentence of paragraph 3 (this paper makes that breakthrough).
 
-**好结构为论证服务**：
-- 文献述评要能体现本文的**视角、思路、方法**与已有研究形成对比——对比出来了，创新性就出来了。
-- 价值段要结合述评与研究内容，基于发现或结论展开，不能凭空拔高。
+**Structure serves the argument**:
+- The literature review must make this paper's **perspective, approach and method** visible as a contrast with prior work. Once the contrast is visible, the novelty is visible.
+- The value paragraph must build on both the review and the content, and on the findings — not float above them.
 
-## 3. 五个检查要点（写完逐条过）
+## 3. Five checkpoints
 
-1. **基本事实交代清楚了吗**？这是经验研究的背景与原因，最基础的一条。
-2. **科学问题提出并讲清了吗**？三个子条件：有理论基础；符合学术同行认可的"假说格式"（不是自创的提法）；能用科学方法展开分析和验证。
-   再补两个动作：用一句话概括所研究的问题；预判"若该问题得到解决，能否在理论上推进对该领域的认识"。
-3. **有力论证了研究价值吗**？价值与创新同等；论证体现在：理论与经验事实的关系、与已有研究的区别和联系、自身逻辑的自洽。
-4. **行文逻辑顺畅吗**？每段有明确目的，每句都围绕该目的展开。
-5. **内容重复吗**？每一句都应独一无二、都有用。
+1. **Are the basic facts clear?** This is the background and rationale of an empirical study — the most elementary requirement.
+2. **Is the scientific question raised and made clear?** Three sub-conditions: it has a theoretical basis; it takes the form of a hypothesis the field recognises (not a private coinage); it can be analysed and tested with scientific methods.
+   Two more moves: state the question in one sentence; and judge in advance whether answering it would advance theoretical understanding of the field.
+3. **Is the value argued, not asserted?** Value and novelty are equally weighted. The argument lives in the relation between theory and empirical fact, in the difference from and connection to prior work, and in the internal consistency of the paper's own logic.
+4. **Is the flow logical?** Every paragraph has a purpose; every sentence serves that purpose.
+5. **Is anything repeated?** Every sentence should be unique and useful.
 
-## 4. 四条注意事项
+## 4. Four cautions
 
-1. **用论证的写法，不是介绍**。两条路径：阐明自身逻辑自洽（含经验逻辑）；比较自己与已有研究。引言不只是交代背景，是要说服读者接受本文的结论与创新。
-2. **"问题"是牛鼻子**。问题立不住，全篇的论证就没有靶心。同时要把文献基础打好——把本文的创新放进一个可比较的框架里，才能"货比三家"。初学者常把精力花在背景和现实问题上，忽视文献基础，导致创新论证缺乏说服力。
-3. **兼顾理论与实证**。把"问题—理论—方法"统一起来考虑。只盯问题与方法、忽视理论，研究容易散、缺乏重心，停留在影响因素分析或描述性分析的层次。
-4. **有的放矢，"的"就是研究目的**。第一段就要明确研究目的，开门见山。目的不明确，内容必然散乱。全局观体现在：题目与各级标题能看出作者为实现研究目的所做的安排；总结发现时必须对研究目的/问题给出正面回答。
+1. **Argue, do not introduce.** Two routes: demonstrate internal consistency (including empirical logic); compare with prior work. The introduction is not there to set the scene — it is there to make the reader accept the conclusion and the contribution.
+2. **The question is the through-line.** If the question does not stand, the argument has no target. Build the literature base at the same time: only by placing the contribution in a comparable frame can it be benchmarked. Beginners spend their energy on background and real-world relevance and neglect the literature base, which is why the novelty argument often fails.
+3. **Hold theory and empirics together.** Treat question–theory–method as one design. Fixating on question and method while ignoring theory leaves the study scattered and centreless, stuck at the level of influencing factors or description.
+4. **Shoot at a target, and the target is the objective.** State the objective in the first paragraph; open the door and walk in. Without a clear objective the content scatters. Global coherence shows up in two places: the title and every heading reveal the arrangement made to reach the objective; and the findings must answer the objective or question head-on.
 
-## 5. 六种常见病（自查表）
+## 5. Six common failures
 
-| 病症 | 表现 | 处方 |
+| Failure | Symptom | Fix |
 |---|---|---|
-| 缺乏论证 | 只介绍不论证；只证明"别人没有，我有" | 补"相对已有研究的边际贡献"这一层论证，做细致比较 |
-| 进入主题太慢 | 背景占了大半篇幅，与问题关联不大 | 背景压缩到能推出问题为止 |
-| 研究问题不明确 | 提不出要回答的问题；或把议题（issue）当问题（question） | 问题应反映"理论认识与现状之间的差距"或"认识上的分歧"，且可被方法检验 |
-| 价值意义缺乏针对性 | 泛泛而谈某一领域，甚至胡乱引用、东拼西凑 | 价值必须围绕自身研究展开 |
-| 不够精练 | 臃肿松散、重点不突出、缺少线索 | 每段一个目的，段间有线索；删与目的无关的句子 |
-| 复制粘贴 | 用几个干瘪的翻版句式，直接得出"具有重要价值" | 逐句检查：这句是在论证，还是在填空 |
+| No argument | Describes instead of argues; only proves "they didn't do it, I did" | Add the second layer: the marginal contribution relative to prior work, argued through detailed comparison |
+| Too slow to the point | Background takes most of the space and barely touches the question | Compress background to what implies the question |
+| Question unclear | No answerable question; an issue is mistaken for a question | A question should reflect a gap between theoretical understanding and the state of affairs, or a disagreement in understanding — and be testable |
+| Value without a target | Talks about the field in general; sometimes pads with unrelated citations | Tie value to this study |
+| Not concise | Bloated, no emphasis, no thread | One purpose per paragraph, a thread across paragraphs; cut sentences that do not serve the purpose |
+| Copy-paste | A few hollow templates that conclude "important value" | Check each sentence: is it arguing, or filling space? |
 
-## 6. 交付格式
+## 6. Output shape
 
 ```
-1 引言
-1.1 研究背景与问题提出
-1.2 文献述评与研究缺口
-1.3 研究目标、内容与特点
-1.4 主要发现
-1.5 研究价值与意义
-1.6 内容安排
+1 Introduction
+1.1 Background and the research question
+1.2 Literature review and the gap
+1.3 Objectives, content and features
+1.4 Main findings
+1.5 Value and significance
+1.6 Organisation
 ```
 
-交付时附两样东西：
-- **呼应检查表**：第 1 段末句 / 第 2 段首句 / 第 2 段末句 / 第 3 段首句 各是什么，是否咬合。
-- **缺口—创新对照表**：每个"研究缺口"对应哪条"本文创新"，一一对齐；对不上的删掉。
+Deliver two artefacts alongside:
+- **Seam check**: what exactly is the last sentence of ¶1, the first of ¶2, the last of ¶2, the first of ¶3 — and do they interlock?
+- **Gap-to-contribution map**: every "gap" paired with the "contribution" that fills it; delete any gap with no matching contribution.
+
+---
+
+*中文版见 [SKILL.zh.md](SKILL.zh.md)。*

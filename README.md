@@ -1,28 +1,46 @@
-# 论文写作 skills
+# Paper-Writing Skills
 
-两个写作框架，按 DSH skill 格式写（`SKILL.md` + `manifest.yaml`），可以脱离 DSH 直接当文档读，也可以随时拷进 `$DSH_HOME/skills/` 使用。
+[English](README.md) · [中文](README.zh.md) · [Español](README.es.md)
 
-| skill | 解决什么 | 来源 |
+Two writing frameworks for empirical papers, packaged as agent skills (`SKILL.md` + `manifest.yaml`). Each skill ships in English (`SKILL.md`) and Chinese (`SKILL.zh.md`). They work standalone as writing specifications — no tooling required — and can be dropped into any agent that reads `SKILL.md`.
+
+| Skill | What it solves | Source |
 |---|---|---|
-| [`discussion-writing`](discussion-writing/SKILL.md) | 讨论章怎么写：核心发现重申 → 与文献对话（支持/冲突）→ 理论贡献 → 实践启示 → 局限与未来 | 按"结果与文献系统性对话"的框架整理，补了证据台账与引用规范 |
-| [`introduction-writing`](introduction-writing/SKILL.md) | 引言怎么写：六段论（背景/述评/目标内容特点/发现/价值/安排）+ 5 个检查要点 + 6 种常见病 | 《实证论文写作八讲》第三讲《如何写引言》，12 页扫描件逐页整理 |
+| [`discussion-writing`](discussion-writing/SKILL.md) | How to write the Discussion: restatement → dialogue with the literature (support / conflict) → theoretical implications → practical implications → limitations and future research | Built from a "results-in-dialogue-with-literature" framework, plus an evidence ledger and citation rules |
+| [`introduction-writing`](introduction-writing/SKILL.md) | How to write the Introduction: six argumentative paragraphs (background / literature review / objectives, content and features / findings / value / organisation) + 5 checkpoints + 6 common failures | *Eight Lectures on Empirical Paper Writing*, Lecture 3 "How to Write an Introduction" (12-page scan, transcribed page by page) |
 
-## 两个 skill 共用的三条底线
+## Three rules shared by both skills
 
-1. 只用作者提供的结果与文献，不引入外部内容。
-2. 每个判断都要能指回本文图表或指定文献；指不回去就标 `[待核]`。
-3. 不替作者升级主张：相关不写成因果，单点不写成普适。
+1. Use only the results and the literature the author supplies. No outside material.
+2. Every claim must point to a figure, table or statistic in the paper, or to a specific supplied source. If it cannot, mark it `[verify]`.
+3. Never upgrade the author's claim: correlation is not causation, one site is not a population.
 
-## 安装到 DSH（可选）
+## Why the Discussion skill starts with a ledger
+
+Most discussions fail for one reason: the paper compares itself with literature it has not actually read closely, and fills the gaps with "studies have shown". The skill therefore requires an evidence table — result → source → relation → one-line reading — before any prose is written. The `relation` column accepts exactly four values: **support / conflict / complement / no counterpart**. Results with no counterpart are described, not forced into a dialogue.
+
+The conflict section is the highest-risk part, so it is scripted: state the difference plainly, offer two or three candidate explanations from four admissible families (sample, measurement, identification, boundary condition), then commit to one — or say explicitly that the data cannot separate them.
+
+## Why the Introduction skill is organised as six paragraphs
+
+The source lecture's central claim is that an introduction is an argument, not a description. The six paragraphs each carry a distinct function, and two seams must interlock: the last sentence of the background with the first of the literature review, and the last of the literature review with the first of the objectives. The skill makes those seams explicit and checkable.
+
+## Install (optional)
+
+Any agent that loads `SKILL.md` will pick these up. For DeepSeek Harness:
 
 ```bash
 cp -r discussion-writing introduction-writing ~/.dsh/skills/
 ```
 
-不装也能用：直接把 `SKILL.md` 当写作规范交给模型，或自己照着检查清单改稿。
+Not installing is also fine — hand `SKILL.md` to a model as a specification, or use the checklists yourself.
 
-## 用法
+## Usage
 
-- 写讨论：`用 discussion-writing 这个 skill，帮我写第 4 章讨论`（附结果表格 + 文献）
-- 写引言：`按 introduction-writing 的六段论，帮我改引言`
-- 自查：把现有章节贴进去，让它逐条对检查清单
+- Discussion: *"Use the discussion-writing skill to draft Section 4. Here are my result tables and the references."*
+- Introduction: *"Rewrite my introduction following the six-paragraph structure in introduction-writing."*
+- Audit: paste an existing section and ask it to run the checklist line by line.
+
+## Licence
+
+MIT
