@@ -41,6 +41,20 @@ Not installing is also fine — hand `SKILL.md` to a model as a specification, o
 - Introduction: *"Rewrite my introduction following the six-paragraph structure in introduction-writing."*
 - Audit: paste an existing section and ask it to run the checklist line by line.
 
+## Loading the Chinese version by default
+
+`SKILL.md` is the default entry point, so agents load the English text. To make the Chinese version the default, swap the filenames inside the skill folder:
+
+```bash
+cd ~/.dsh/skills/discussion-writing
+mv SKILL.md SKILL.en.md      # keep the English file under a new name
+mv SKILL.zh.md SKILL.md      # the Chinese file takes over the default entry
+```
+
+**Order matters.** Running `mv SKILL.zh.md SKILL.md` first overwrites the English file and it is gone. To delete the English version instead: `rm SKILL.md && mv SKILL.zh.md SKILL.md`.
+
+`manifest.yaml` needs no change — it declares name and description, not filenames. Repeat for each skill folder (`discussion-writing`, `introduction-writing`).
+
 ## Licence
 
 MIT

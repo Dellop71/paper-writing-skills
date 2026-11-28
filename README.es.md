@@ -41,6 +41,20 @@ También puede usarse sin instalar: entregue `SKILL.md` a un modelo como especif
 - Introducción: *«Reescribe mi introducción siguiendo la estructura de seis párrafos de introduction-writing».*
 - Auditoría: pegue una sección existente y pida que recorra la lista de verificación punto por punto.
 
+## Cargar la versión en chino por defecto
+
+`SKILL.md` es el punto de entrada por defecto, así que los agentes cargan el texto en inglés. Para que el chino sea el predeterminado, intercambie los nombres dentro de la carpeta del skill:
+
+```bash
+cd ~/.dsh/skills/discussion-writing
+mv SKILL.md SKILL.en.md      # conserva el inglés con otro nombre
+mv SKILL.zh.md SKILL.md      # el chino pasa a ser la entrada por defecto
+```
+
+**El orden importa.** Si ejecuta `mv SKILL.zh.md SKILL.md` primero, sobrescribe el archivo en inglés y lo pierde. Para eliminarlo: `rm SKILL.md && mv SKILL.zh.md SKILL.md`.
+
+`manifest.yaml` no cambia: declara nombre y descripción, no nombres de archivo. Repita el proceso en cada carpeta (`discussion-writing`, `introduction-writing`).
+
 ## Licencia
 
 MIT
