@@ -7,6 +7,19 @@ description: "Write or revise the Discussion section of an empirical paper as a 
 
 Turn "results" into "a dialogue with the literature". The job is not to restate the findings. It is to answer one question: **which existing claim does your finding force someone to revise?**
 
+## 0. Eight hard rules (these override everything below)
+
+1. Delete any sentence that only pre-empts criticism. Test: remove it — does the argument weaken? If not, cut it.
+2. Conclusion first: the first sentence of a paragraph states the claim; reasons and examples follow.
+3. Never use "it is worth noting", "it should be noted", "this is not to say", "to be clear", or their Chinese equivalents.
+4. Replace hedges (possibly, to some extent) with a concrete condition; if no condition can be stated, delete.
+5. Do not answer objections nobody raised. State sample, period and context boundaries once.
+6. Add no new facts, data or citations. Mark missing content `[to supply]`.
+7. Never use the "not X but Y" construction. No exceptions.
+8. No colons in body prose (captions and front-matter fields excepted).
+
+---
+
 ## 0. Three hard rules (violate any one and the draft goes back)
 
 1. **Use exactly two kinds of material**: the paper's own results, and the literature the author supplied. No outside citations, no "as is well known", no invented facts.
