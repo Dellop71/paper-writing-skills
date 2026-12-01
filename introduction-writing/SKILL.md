@@ -20,7 +20,7 @@ An "introduction" lists the objective, approach, method and conclusion. An argum
 4. Replace hedges (possibly, to some extent) with a concrete condition; if no condition can be stated, delete.
 5. Do not answer objections nobody raised. State sample, period and context boundaries once.
 6. Add no new facts, data or citations. Mark missing content `[to supply]`.
-7. Never use the "not X but Y" construction. No exceptions.
+7. No antithesis. Not "not X but Y", and not its variants: "no A, no B, what changed is C", "what really matters is", "looks like X, actually Y", "surface vs substance". Judge by meaning: two clauses saying what something is not, with the verdict last.
 8. No colons in body prose (captions and front-matter fields excepted).
 9. Avoid negation-as-defence ("we do not / cannot / not identified"). State what the evidence shows.
 10. Methods serve the argument: every method states which claim it supports; no procedural inventory.
