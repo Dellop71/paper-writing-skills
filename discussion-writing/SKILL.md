@@ -1,9 +1,12 @@
 ---
 name: discussion-writing
-description: "Write or revise the Discussion section of an empirical paper as a systematic dialogue between the author's own results and the literature that was actually supplied. Use when the user asks for a discussion chapter or framework, wants results compared with prior work, needs theoretical or practical implications, limitations and future directions, or wants an existing discussion checked for unsupported claims and citation problems."
+description: 写论文的讨论章（Discussion）：核心发现、结果与文献对话（支持/冲突）、理论贡献、实践启示、局限与未来研究。触发词：讨论、讨论章、讨论部分、结果讨论、理论贡献、研究局限、与文献对话。Use when writing or revising the Discussion section of an empirical paper.
 ---
 
 # Discussion Section: A Writing Framework
+
+> **什么时候用**：用户说「写讨论章 / 讨论部分 / 结果怎么和文献对话 / 理论贡献怎么写 / 局限和展望」，或提到「老师（导师、审稿人）说讨论不行」。
+> **When to use**: the user asks for a Discussion chapter, comparison with prior work, theoretical or practical implications, limitations, or future research.
 
 Turn "results" into "a dialogue with the literature". The job is not to restate the findings. It is to answer one question: **which existing claim does your finding force someone to revise?**
 

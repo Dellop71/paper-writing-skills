@@ -1,9 +1,12 @@
 ---
 name: introduction-writing
-description: "Write or revise the Introduction of an empirical paper using the six-paragraph argumentative structure (background, literature review, objectives/content/features, findings, value, organisation). Use when the user asks how to write an introduction, needs an introduction diagnosed for missing argumentation, wants the research question sharpened, or needs the literature review reframed as a gap the paper fills."
+description: 写论文的引言（Introduction）：研究背景、文献综述与研究缺口、研究目标与内容、主要发现、研究价值、内容安排（六段论）。触发词：引言、前言、文献综述、研究问题、研究缺口、论文结构。Use when writing or revising the Introduction or literature review.
 ---
 
 # Introduction Writing: The Six-Paragraph Argument
+
+> **什么时候用**：用户说「写引言 / 前言 / 文献综述 / 研究缺口 / 研究问题不清楚 / 论文结构不对」，或提到「引言被批」。
+> **When to use**: the user asks for an Introduction, literature review, research gap, or a sharper research question.
 
 Based on Lecture 3 of *Eight Lectures on Empirical Paper Writing*. One sentence carries the whole method: **an introduction is an argument, not an introduction.**
 
