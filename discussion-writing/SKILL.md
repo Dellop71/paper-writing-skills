@@ -7,7 +7,7 @@ description: "Write or revise the Discussion section of an empirical paper as a 
 
 Turn "results" into "a dialogue with the literature". The job is not to restate the findings. It is to answer one question: **which existing claim does your finding force someone to revise?**
 
-## 0. Eight hard rules (these override everything below)
+## 0. Ten hard rules (these override everything below)
 
 1. Delete any sentence that only pre-empts criticism. Test: remove it — does the argument weaken? If not, cut it.
 2. Conclusion first: the first sentence of a paragraph states the claim; reasons and examples follow.
@@ -17,6 +17,8 @@ Turn "results" into "a dialogue with the literature". The job is not to restate 
 6. Add no new facts, data or citations. Mark missing content `[to supply]`.
 7. Never use the "not X but Y" construction. No exceptions.
 8. No colons in body prose (captions and front-matter fields excepted).
+9. Avoid negation-as-defence ("we do not / cannot / not identified"). State what the evidence shows.
+10. Methods serve the argument: every method states which claim it supports; no procedural inventory.
 
 ---
 
