@@ -1,0 +1,10 @@
+name: manuscript-formatting
+version: 1.0.0
+description: 论文排版：六项一次性核对（页眉页脚/题目标题/摘要关键词/正文文字/正文图表/参考文献），先全查再统一改；Manuscript formatting against a template, audit-all-then-fix-once
+author: Dellop71
+tags:
+  - academic-writing
+  - manuscript
+  - formatting
+  - docx
+tools: []
