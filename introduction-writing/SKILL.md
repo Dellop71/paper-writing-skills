@@ -12,7 +12,7 @@ Based on Lecture 3 of *Eight Lectures on Empirical Paper Writing*. One sentence 
 
 An "introduction" lists the objective, approach, method and conclusion. An argument uses evidence to support a claim — that this study is important, new, and feasible.
 
-## 0. Ten hard rules (these override everything below)
+## 0. Eleven hard rules (these override everything below)
 
 1. Delete any sentence that only pre-empts criticism. Test: remove it — does the argument weaken? If not, cut it.
 2. Conclusion first: the first sentence of a paragraph states the claim; reasons and examples follow.
@@ -24,10 +24,11 @@ An "introduction" lists the objective, approach, method and conclusion. An argum
 8. No colons in body prose (captions and front-matter fields excepted).
 9. Avoid negation-as-defence ("we do not / cannot / not identified"). State what the evidence shows.
 10. Methods serve the argument: every method states which claim it supports; no procedural inventory.
+11. No spaces in body text: 10.7℃ not 10.7 ℃, 63mm not 63 mm, pH8.3 not pH 8.3. Only figure/table captions and headings keep typesetting spaces.
 
 ---
 
-## 0. What an introduction is for
+## 0.1 What an introduction is for
 
 | Dimension | Requirement |
 |---|---|

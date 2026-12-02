@@ -10,7 +10,7 @@ description: 写论文的讨论章（Discussion）：核心发现、结果与文
 
 Turn "results" into "a dialogue with the literature". The job is not to restate the findings. It is to answer one question: **which existing claim does your finding force someone to revise?**
 
-## 0. Ten hard rules (these override everything below)
+## 0. Eleven hard rules (these override everything below)
 
 1. Delete any sentence that only pre-empts criticism. Test: remove it — does the argument weaken? If not, cut it.
 2. Conclusion first: the first sentence of a paragraph states the claim; reasons and examples follow.
@@ -22,10 +22,11 @@ Turn "results" into "a dialogue with the literature". The job is not to restate 
 8. No colons in body prose (captions and front-matter fields excepted).
 9. Avoid negation-as-defence ("we do not / cannot / not identified"). State what the evidence shows.
 10. Methods serve the argument: every method states which claim it supports; no procedural inventory.
+11. No spaces in body text: 10.7℃ not 10.7 ℃, 63mm not 63 mm, pH8.3 not pH 8.3. Only figure/table captions and headings keep typesetting spaces.
 
 ---
 
-## 0. Three hard rules (violate any one and the draft goes back)
+## 0.1 Three hard rules (violate any one and the draft goes back)
 
 1. **Use exactly two kinds of material**: the paper's own results, and the literature the author supplied. No outside citations, no "as is well known", no invented facts.
 2. **Every claim must point somewhere**: to a figure, table or statistic in this paper, or to a specific conclusion in a specific supplied source. If a sentence cannot point anywhere, delete it or mark it `[verify]`.
