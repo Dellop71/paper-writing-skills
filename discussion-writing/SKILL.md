@@ -14,7 +14,7 @@ Turn "results" into "a dialogue with the literature". The job is not to restate 
 
 1. Delete any sentence that only pre-empts criticism. Test: remove it — does the argument weaken? If not, cut it.
 2. Conclusion first: the first sentence of a paragraph states the claim; reasons and examples follow.
-3. Never use "it is worth noting", "it should be noted", "this is not to say", "to be clear", or their Chinese equivalents.
+3. Never use "it is worth noting", "it should be noted", "this is not to say", "to be clear", or their Chinese equivalents; and avoid AI-favourite words (赋能, 抓手, 闭环, 痛点, paradigm, robust, leverage, delve). 核心 / 生态 / 系统 / 协同 are real terms and are fine.
 4. Replace hedges (possibly, to some extent) with a concrete condition; if no condition can be stated, delete.
 5. Do not answer objections nobody raised. State sample, period and context boundaries once.
 6. Add no new facts, data or citations. Mark missing content `[to supply]`.
