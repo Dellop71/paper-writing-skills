@@ -205,6 +205,8 @@ Banned: "prove" for correlational data; "significantly affects" for an uncontrol
 12. No paragraph that duplicates the Results?
 13. Vary the method frame: never open a sentence with "用 X" / "由 X 量化". Use 采用 X 法 or make the indicator the subject. Four lines of the same frame read as an inventory, not an argument.
 14. No rhetorical questions in body text: no sentence ending in 能否 / 如何 / 是否, no question marks, no self-answered questions. Headings are noun phrases.
+15. No paired negation: never "not A, and not B either". Split into two sentences.
+16. No rhetorical devices: no simile, no tricolon, no personification, no hyperbole.
 
 ## 7. Output shape
 
