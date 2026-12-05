@@ -1,212 +1,179 @@
 ---
 name: introduction-writing
-description: 写论文的引言（Introduction）：研究背景、文献综述与研究缺口、研究目标与内容、主要发现、研究价值、内容安排（六段论）。触发词：引言、前言、文献综述、研究问题、研究缺口、论文结构。Use when writing or revising the Introduction or literature review.
+description: 写论文的引言（Introduction），三段式：产业与问题、已有研究与缺口、本研究对象与切入点。触发词：引言、前言、研究背景、文献综述、研究缺口、研究意义、论文结构。Use when writing or revising the Introduction of an empirical paper.
 ---
 
-# Introduction Writing: The Six-Paragraph Argument
+# Introduction Writing: Three Paragraphs
 
-> **什么时候用**：用户说「写引言 / 前言 / 文献综述 / 研究缺口 / 研究问题不清楚 / 论文结构不对」，或提到「引言被批」。
-> **When to use**: the user asks for an Introduction, literature review, research gap, or a sharper research question.
+> **什么时候用**：用户说「写引言 / 前言 / 研究背景 / 文献综述 / 研究缺口 / 引言被批」，或贴一段引言让你改。
+> **When to use**: the user asks for an Introduction, background, literature review, research gap, or a sharper research question.
 
-Based on Lecture 3 of *Eight Lectures on Empirical Paper Writing*. One sentence carries the whole method: **an introduction is an argument, not an introduction.**
+Three paragraphs, one job each: **why the industry matters, what others did and where they fell short, what you did and who uses it.**
 
-An "introduction" lists the objective, approach, method and conclusion. An argument uses evidence to support a claim — that this study is important, new, and feasible.
+| Paragraph | Answers | Ends on |
+|---|---|---|
+| 1 | Why this industry is worth studying | Significance |
+| 2 | What is known, what is missing, why now | The gap |
+| 3 | Which object, which entry point, what you did | The basis you provide |
 
-## 0. Eleven hard rules (these override everything below)
+Length roughly 2 : 5 : 3. For an 8,000-word paper, the introduction is 800–1,000 words.
+
+## 0. Sixteen hard rules (these override everything below)
 
 1. Delete any sentence that only pre-empts criticism. Test: remove it — does the argument weaken? If not, cut it.
 2. Conclusion first: the first sentence of a paragraph states the claim; reasons and examples follow.
-3. Never use "it is worth noting", "it should be noted", "this is not to say", "to be clear", or their Chinese equivalents; and avoid AI-favourite words (赋能, 抓手, 闭环, 痛点, paradigm, robust, leverage, delve). 核心 / 生态 / 系统 / 协同 are real terms and are fine.
-4. Replace hedges (possibly, to some extent) with a concrete condition; if no condition can be stated, delete.
+3. Never use 值得注意的是 / 需要强调的是 / 这并不意味着 / 不能简单地认为 / 综上所述, nor AI-favourite words (赋能, 抓手, 闭环, 痛点, 底层逻辑, 颗粒度, 顶层设计, 范式, 鲁棒, 换句话说, 不难发现, 在某种程度上, 因人而异). 核心 / 生态 / 系统 / 协同 are real terms and are fine.
+4. Replace hedges (可能 / 在一定程度上) with a concrete condition; if no condition can be stated, delete.
 5. Do not answer objections nobody raised. State sample, period and context boundaries once.
 6. Add no new facts, data or citations. Mark missing content `[to supply]`.
-7. No antithesis. Not "not X but Y", and not its variants: "no A, no B, what changed is C", "what really matters is", "looks like X, actually Y", "surface vs substance". Judge by meaning: two clauses saying what something is not, with the verdict last.
+7. No antithesis: not "not X but Y", and not its variants ("no A, no B, what changed is C", "what really matters is", "looks like X, actually Y"). Judge by meaning: two clauses saying what something is not, with the verdict last.
 8. No colons in body prose (captions and front-matter fields excepted).
-9. Avoid negation-as-defence ("we do not / cannot / not identified"). State what the evidence shows.
+9. Avoid negation-as-defence (不作 / 不设 / 不能 / 不识别). State what the evidence shows.
 10. Methods serve the argument: every method states which claim it supports; no procedural inventory.
-11. No spaces in body text: 10.7℃ not 10.7 ℃, 63mm not 63 mm, pH8.3 not pH 8.3. Only figure/table captions and headings keep typesetting spaces.
+11. No spaces in body text: 10.7℃ not 10.7 ℃, 63mm not 63 mm, pH8.3 not pH 8.3. Only captions and headings keep typesetting spaces.
 12. Indent body paragraphs 2 characters (paragraph setting, not typed spaces); figures, tables and captions are not indented; figure/table names use Word's Insert Caption (SEQ field), never typed manually.
 13. Vary the method frame: never open a sentence with "用 X" / "由 X 量化". Use 采用 X 法 or make the indicator the subject. Four lines of the same frame read as an inventory, not an argument.
 14. No rhetorical questions in body text: no sentence ending in 能否 / 如何 / 是否, no question marks, no self-answered questions. Headings are noun phrases.
-15. No paired negation: never "not A, and not B either". Split into two sentences.
-16. No rhetorical devices: no simile, no tricolon, no personification, no hyperbole.
+15. No paired negation: never "not A, and not B either" (不…，也不…). Split into two sentences, each stating one fact.
+16. No rhetorical devices: no simile (如同/犹如/仿佛), no tricolon (既…又…还…), no personification, no hyperbole. State facts; do not describe.
 
----
+## 1. Paragraph 1: Industry and problem
 
-## 0.1 What an introduction is for
+Four components, in order:
 
-| Dimension | Requirement |
+1. **Context**: policy, planning, or the industry's scale and standing (one sentence, concrete)
+2. **Object**: which cultivar or sector, and its value (one sentence)
+3. **Problem**: what actually goes wrong in production (three or four items, parallel)
+4. **Close**: why a standard is needed (one sentence, landing on significance)
+
+Model (蜂糖李):
+
+> 蜂糖李是贵州特有的优良地方李品种，经济价值较高，**但营养生长偏旺，生产中普遍存在树冠郁闭、内膛光照不足、结果部位外移等问题，果实品质难以稳定**。建立规范化的修剪技术体系对蜂糖李产业的健康发展具有重要意义。
+
+Component 2 names the cultivar and its value in one sentence; component 3 lists four concrete problems in parallel; component 4 lands on why the standard matters.
+
+Requirements:
+- Problems must be **observable** (canopy closure, low interior light, fruiting shifted outward), not "quality needs improvement"
+- With no policy context, use industry scale or economic standing — never invent a document title
+- The last sentence states **significance**, not "therefore this study…" — that belongs to paragraph 3
+
+Forbidden:
+- ✗ `随着农业现代化的不断推进，果树产业取得了长足发展。` (spins in place)
+- ✗ `蜂糖李营养丰富，深受消费者喜爱。` (unrelated to the problem)
+
+## 2. Paragraph 2: What is known, what is missing
+
+This is the centre of gravity. Four moves, in this order.
+
+### Move 1 · Mechanism (one sentence)
+
+Say **why** the practice works, not who studied it.
+
+`{Practice} changes {object} through {pathway one}, and affects {outcome} through {pathway two}.`
+
+> 休眠期修剪**通过减少枝量直接改变源库关系**，也**通过改善冠层光照与通风微环境影响叶片光合和养分分配**。
+
+### Move 2 · Evidence (two to four sentences, each cited)
+
+Group by species or context. **Include at least one counter-example.**
+
+`In {object one}, {practice} {effect} (ref); in {object two}, {practice} {effect} (ref).`
+
+> 合理的休眠期修剪可控制苹果等果树的无效新梢生长、改善冠层通风透光、提升果实糖度与着色[1,2]；在桃和甜樱桃等核果类果树上，疏枝强度直接调控新梢生长势与结果枝组质量[3,4]；…**黑果腺肋花楸加大疏剪强度则未带来额外收益[11]**。
+
+That last sentence is the counter-example. Without it, the generalisation in Move 3 has nothing to stand on.
+
+### Move 3 · Generalisation (one sentence, mandatory)
+
+Collapse the evidence into one regularity. This is the hinge: **without it, the evidence is just a list.**
+
+`可见{effect} varies with {dimension}.`
+
+> **可见修剪效应因树种而异。**
+
+### Move 4 · Gap (one sentence, derived from Move 3)
+
+`目前{object}的{variable}系统研究仍较有限，生产上多沿用{other group}的经验参数。`
+
+> **目前李属果树疏枝强度的系统研究仍较有限，生产上多沿用其他核果类的经验参数。**
+
+One requirement: **the gap must follow from the generalisation.**
+
+| Generalisation | Gap |
 |---|---|
-| Content | Argue the importance, novelty, theoretical value and practical significance of this study |
-| Form | Six parts: background / literature review / objectives, content and features / findings / value and significance / organisation |
-| Mode | Argumentative: combine empirical facts with prior research, and support the claim with evidence in a deliberate order |
-| Traits | Self-contained, argumentative, novel |
+| Effects vary by species | This species is untested; other species' numbers cannot be transferred |
+| Effects depend on dose | The optimum dose is unknown |
+| Effects vary with tree age | No data for mature trees |
 
-**Three elements**: function (raise the question or hypothesis → test it → argue for it), action (summarise, compare, argue), object (new vs. old hypotheses, theoretical assumptions and empirical evidence). They must line up: function dictates action, action points at object.
+Forbidden:
+- ✗ Listing: `张三(2020) studied A, 李四(2021) studied B, 王五(2022) studied C.`
+- ✗ Empty gap: `相关研究仍较少，有待深入。`
+- ✗ No generalisation: piling up evidence and jumping straight to "research is insufficient".
 
-**Three routes of argumentation** — an introduction that misses one is incomplete:
-1. Show that the study's own logic is internally consistent (including its empirical logic).
-2. Compare with prior work and state the difference and the connection.
-3. Argue that the design can actually test the hypothesis.
+## 3. Paragraph 3: This study
 
-## 1. Six paragraphs: what each one does
-
-Suggested length for an 8,000-word paper: background 15%, literature review 35%, objectives/content/features 20%, findings 10%, value 12%, organisation 8%.
-
-### Paragraph 1 — Background · action: describe · object: facts, data, news · function: set up the question
-
-Move from **a real-world change, conflict or contradiction → the question this field studies**.
-
-- Open on a concrete fact: a statistic, a policy, an anomaly. Never "with the continuous development of…".
-- Keep only the background that implies the question. Industry overviews and policy lists that do not bear on it get cut.
-- The paragraph must end on the question, and that closing sentence must interlock with the opening of paragraph 2.
-
-Patterns:
-- `Since {year}, {indicator} rose from {a} to {b}, while {another indicator} for {group/region} fell by {c}. This divergence points to {question}.`
-- `{Policy} requires {…}, but in practice {…}; the gap between them is where this paper starts.`
-
-Do not write:
-- `With the rapid development of the economy, the {industry} has made great progress and attracted wide attention.` (too slow to the point)
-- `{Industry} is a pillar of the national economy and of strategic importance.` (background unrelated to the question)
-
-### Paragraph 2 — Literature review · action: classify, compare, verify · object: the gap between theory and practice · function: raise the question
-
-The most important paragraph, and where the argument concentrates.
-
-Method:
-1. **Stratify by research question**, not chronologically. Stratify by object–mechanism–method, or by position–counter-position.
-2. For each stratum: what this line did, what it concluded, **and what it did not do**.
-3. Close on a **specific gap**: not "few studies exist", but "{mechanism} has not been tested under {condition}".
-4. The gap must map one-to-one onto the paper's contribution: what this paper can do is exactly what the prior work did not.
-
-Patterns:
-- `Prior work agrees on {A} (Author, Year; Author, Year) but disagrees on {B}: one line holds {…}, another {…}.`
-- `These studies take {sample/context} as their object; {mechanism} under {condition} remains untested.`
-- `{Method} can identify {…} but cannot separate {…}, which limits any answer to {question}.`
-
-**Two distinctions that are usually missed**:
-- The literature review in the introduction ≠ the "literature review" section of the body. The former exists to **foreground this paper's contribution**: short, targeted. The latter aims at completeness.
-- The review must **evaluate**, and the evaluation must be **specific**: name the one thing others did not do that this paper does.
-
-Do not write:
-- `Zhang (2020) studied A, Li (2021) studied B, Wang (2022) studied C.` (a list, no comparison, no evaluation)
-- `Prior research has produced rich results, but further depth is still needed.` (a gap with no content)
-
-### Paragraph 3 — Objectives, content and features · action: summarise · function: report
-
-Three layers, all anchored to the contribution, which lives in the hypothesis:
-
-1. **Objective** — precise. One sentence: which question will be answered.
-2. **Content** — concrete. May be itemised: which data, which design, which hypothesis tested.
-3. **Features** — what is different from prior work: new sample, new condition, new mechanism, or new identification strategy.
-
-**It cannot appear out of nowhere.** The first sentence must pick up the "direction of breakthrough" that closed paragraph 2. If paragraph 2 said "untested", this paragraph says "we test it".
-
-Patterns:
-- `To address this gap, we take {object} as our sample and test {hypothesis}: under {condition}, {A} affects {B} through {mechanism}.`
-- `Relative to prior work, three features stand out: {…}; {…}; {…}.`
-
-Do not write:
-- `The objective of this paper is to conduct an in-depth exploration of {topic}.` (not an objective)
-- `This is the first study to examine {topic}.` (delete unless you have a search record)
-
-### Paragraph 4 — Findings · action: summarise · function: conclude
-
-Answer the question posed in paragraph 3 directly, especially the **result of the hypothesis test**.
-
-- Itemise, most important first.
-- Direction and condition only, no values (values belong to Results).
-- Every finding must map to an objective in paragraph 3. If it does not, either the objective is surplus or the finding is missing.
-
-Patterns:
-- `We find that {finding 1}; the effect strengthens under {condition} and disappears under {another}.`
-- `Consistent with / contrary to expectation, {…}.`
-
-### Paragraph 5 — Value and significance · action: distil · object: the question, theory and real-world settings · function: argue for value
-
-Argue value on top of the findings, **targeted at the contribution**. Never generic.
-
-- Theoretical value: which existing claim now needs revision or extension — one sentence, not a paragraph (the full argument belongs to the Discussion).
-- Practical significance: for which actor, in which setting.
-- Value and novelty carry equal weight. If you claim novelty but not usefulness, the reviewer asks "so what".
-
-Patterns:
-- `The value of this paper is that the claim in {theory} about {…} needs the qualifier {condition}.`
-- `For {actor}, our results imply {action} under {setting}.`
-
-Do not write:
-- `This study has important theoretical and practical value.` (zero information)
-- `It provides a reference for relevant departments to formulate policy.` (which department, which policy, referenced how?)
-
-### Paragraph 6 — Organisation · action: describe · function: show the structure
-
-Not a table of contents. It should read as **a plan**: the deployment of the design and the analysis strategy, not signposts.
-
-- Say which argumentative task each section carries, not merely what each section contains.
-- Three to four sentences.
+| Element | Requirement | Example |
+|---|---|---|
+| Object | cultivar + age + training system | 8 年生自然开心形蜂糖李 |
+| **Entry point** | turn the abstract variable into an operable dose axis | 以单株实际保留一年生枝数为连续剂量轴 |
+| Content | what you measured, four or five items | 树体生长、冠层光环境、叶片光合与氮素营养、产量构成因子及果实品质 |
+| Landing | who uses it, in what setting | 为成龄蜂糖李园的高效优质栽培提供依据 |
 
 Pattern:
-- `The remainder proceeds as follows: Section 2 sets out data and identification, Section 3 reports {…}, Section 4 discusses {…}, Section 5 concludes.`
-- Better: `To answer the question, we first {…}, then {…}, and finally {…}.`
 
-Do not write:
-- `Section 2 is the literature review, Section 3 the research design, Section 4 the empirical results, Section 5 the conclusion.` (pure signposting)
+`本研究以{object}为对象，以{entry point}为{variable type}，设{treatments}开展{duration}试验，分析{content}，并{model/validate}，为{setting}提供依据。`
 
-## 2. Structure and seams
+**The entry point is where the novelty sits.** It must name an operable variable:
+- ✓ `以单株实际保留一年生枝数为连续剂量轴`
+- ✗ `设置不同修剪强度` (how many? measured how?)
 
-**Order**: question → prior research → this study. These are cumulative, not parallel.
+**Watch the length**: this pattern easily runs past 140 characters (the model above is 142 and fails lint). Split it:
 
-**Two seams that must interlock** (the first thing a reviewer checks):
-1. Last sentence of paragraph 1 (the question, made specific) ↔ first sentence of paragraph 2 (the state of research on exactly that question).
-2. Last sentence of paragraph 2 (the direction of a possible breakthrough) ↔ first sentence of paragraph 3 (this paper makes that breakthrough).
+> 本研究以 8 年生自然开心形蜂糖李为对象，以单株实际保留一年生枝数为连续剂量轴，设 4 个疏枝强度处理开展两年定位试验。
+> 分析疏枝强度对树体生长、冠层光环境、叶片光合与氮素营养、产量构成因子及果实品质的影响，并以保留枝数为连续变量建立产量与品质的回归关系，为成龄蜂糖李园的高效优质栽培提供依据。
 
-**Structure serves the argument**:
-- The literature review must make this paper's **perspective, approach and method** visible as a contrast with prior work. Once the contrast is visible, the novelty is visible.
-- The value paragraph must build on both the review and the content, and on the findings — not float above them.
+## 4. Two seams
 
-## 3. Five checkpoints
+| Seam | Previous sentence | Next sentence | Test |
+|---|---|---|---|
+| ¶1 → ¶2 | A standard **matters** | **Why the practice works** (mechanism) | Significance says "build a standard"; mechanism explains why it works |
+| ¶2 → ¶3 | Research on this genus **is limited** | This study **takes that genus** | The gap says "untested"; ¶3 must test it |
 
-1. **Are the basic facts clear?** This is the background and rationale of an empirical study — the most elementary requirement.
-2. **Is the scientific question raised and made clear?** Three sub-conditions: it has a theoretical basis; it takes the form of a hypothesis the field recognises (not a private coinage); it can be analysed and tested with scientific methods.
-   Two more moves: state the question in one sentence; and judge in advance whether answering it would advance theoretical understanding of the field.
-3. **Is the value argued, not asserted?** Value and novelty are equally weighted. The argument lives in the relation between theory and empirical fact, in the difference from and connection to prior work, and in the internal consistency of the paper's own logic.
-4. **Is the flow logical?** Every paragraph has a purpose; every sentence serves that purpose.
-5. **Is anything repeated?** Every sentence should be unique and useful.
+Copy those four sentences out on their own and read them in sequence. If they do not connect, the paragraph is not finished.
 
-## 4. Four cautions
+## 5. Checklist
 
-1. **Argue, do not introduce.** Two routes: demonstrate internal consistency (including empirical logic); compare with prior work. The introduction is not there to set the scene — it is there to make the reader accept the conclusion and the contribution.
-2. **The question is the through-line.** If the question does not stand, the argument has no target. Build the literature base at the same time: only by placing the contribution in a comparable frame can it be benchmarked. Beginners spend their energy on background and real-world relevance and neglect the literature base, which is why the novelty argument often fails.
-3. **Hold theory and empirics together.** Treat question–theory–method as one design. Fixating on question and method while ignoring theory leaves the study scattered and centreless, stuck at the level of influencing factors or description.
-4. **Shoot at a target, and the target is the objective.** State the objective in the first paragraph; open the door and walk in. Without a clear objective the content scatters. Global coherence shows up in two places: the title and every heading reveal the arrangement made to reach the objective; and the findings must answer the objective or question head-on.
+1. Does ¶1 land on significance, or has it drifted into "therefore this study…"?
+2. Are ¶1's problems observable, or just "needs improvement"?
+3. Is ¶2's first sentence a mechanism, or a literature list?
+4. Is there at least one counter-example in the evidence?
+5. Is there a generalisation sentence? Delete it — does the gap still stand?
+6. Is the gap a consequence of the generalisation, or just "few studies"?
+7. Is ¶3's entry point an operable variable?
+8. Does ¶3 end with "为…提供依据"?
+9. Do the three paragraphs sit near 2 : 5 : 3?
+10. Do the two seams connect on their own?
 
-## 5. Six common failures
+## 6. Six common failures
 
 | Failure | Symptom | Fix |
 |---|---|---|
-| No argument | Describes instead of argues; only proves "they didn't do it, I did" | Add the second layer: the marginal contribution relative to prior work, argued through detailed comparison |
-| Too slow to the point | Background takes most of the space and barely touches the question | Compress background to what implies the question |
-| Question unclear | No answerable question; an issue is mistaken for a question | A question should reflect a gap between theoretical understanding and the state of affairs, or a disagreement in understanding — and be testable |
-| Value without a target | Talks about the field in general; sometimes pads with unrelated citations | Tie value to this study |
-| Not concise | Bloated, no emphasis, no thread | One purpose per paragraph, a thread across paragraphs; cut sentences that do not serve the purpose |
-| Copy-paste | A few hollow templates that conclude "important value" | Check each sentence: is it arguing, or filling space? |
+| Empty context | Opens with "随着…的发展" | Replace with a number or a concrete problem |
+| Literature list | A studied X, B studied Y | Group by finding; add a generalisation |
+| No generalisation | Evidence, then "research is insufficient" | Insert "可见…因…而异" |
+| Empty gap | "Few studies, needs depth" | Name the variable and the object that are missing |
+| Vague entry point | "Set different treatments" | State the dose axis, gradient, duration |
+| No landing | ¶3 stops at "we analysed" | Add "为…提供依据" |
 
-## 6. Output shape
+## 7. Output shape
 
 ```
 1 Introduction
-1.1 Background and the research question
-1.2 Literature review and the gap
-1.3 Objectives, content and features
-1.4 Main findings
-1.5 Value and significance
-1.6 Organisation
+(¶1: industry and problem)
+(¶2: mechanism → evidence → generalisation → gap)
+(¶3: object + entry point + content + landing)
 ```
 
 Deliver two artefacts alongside:
-- **Seam check**: what exactly is the last sentence of ¶1, the first of ¶2, the last of ¶2, the first of ¶3 — and do they interlock?
-- **Gap-to-contribution map**: every "gap" paired with the "contribution" that fills it; delete any gap with no matching contribution.
-
----
-
-*中文版见 [SKILL.zh.md](SKILL.zh.md)。*
+- **Seam check**: the last sentence of ¶1, first of ¶2, last of ¶2, first of ¶3 — four sentences, side by side
+- **Gap-to-entry-point map**: what the gap is, and which design in ¶3 closes it

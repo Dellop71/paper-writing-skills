@@ -1,6 +1,6 @@
 name: introduction-writing
-version: 1.8.0
-description: 写论文的引言：背景、文献综述与缺口、目标与发现、价值、结构（六段论）；Introduction in six argumentative paragraphs
+version: 2.0.0
+description: 写论文的引言，三段式：产业与问题、已有研究与缺口（机制→证据→归纳→缺口）、本研究对象与切入点；Introduction in three paragraphs
 author: Dellop71
 tags:
   - academic-writing
